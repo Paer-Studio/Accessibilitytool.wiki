@@ -1,19 +1,19 @@
 # Documentatie Annelinde
 
-Toegankelijkheid Menu:
+## Toegankelijkheid Menu:
 
 Opties:
-
 - Verschillende talen kunnen instellen
   - Nederlands
   - Engels
+  - ""
 
-- Toegankelijkheidsprofielen
+Toegankelijkheidsprofielen:
   - Blind (dan wordt de website voorgelezen)
   - Kleurenblind (dan worden de kleuren aangepast)
   - Slecht zicht (dan wordt de tekst groter)
 
-## Overige opties
+Overige opties:
 - Lees pagina
 - Contrast hoog
 - Smart contrast
@@ -25,6 +25,14 @@ Opties:
 - Dyslexie vriendelijk
 - Muis
 - Knopinfo
-- Paginastructuur
-- Lijnhoogte
 - Tekst uitlijnen
+
+## Belangrijk:
+
+## Bronnen:
+
+- https://www.w3.org/WAI/tutorials/menus/
+
+
+
+
