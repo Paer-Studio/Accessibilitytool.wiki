@@ -27,4 +27,4 @@ Opties:
 - Knopinfo
 - Paginastructuur
 - Lijnhoogte
-- Test uitlijnen
+- Tekst uitlijnen
