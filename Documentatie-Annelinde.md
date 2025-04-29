@@ -7,8 +7,6 @@ Opties:
 - Verschillende talen kunnen instellen
   - Nederlands
   - Engels
-  - Duits
-  - ""
 
 - Toegankelijkheidsprofielen
   - Motorisch gehandicapt
