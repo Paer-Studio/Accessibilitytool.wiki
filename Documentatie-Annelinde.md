@@ -9,13 +9,11 @@ Opties:
   - Engels
 
 - Toegankelijkheidsprofielen
-  - Motorisch gehandicapt
-  - Blind
-  - Kleurenblind 
-  - Dyslexie
-  - Slecht zicht
-  - ADHD
+  - Blind (dan wordt de website voorgelezen)
+  - Kleurenblind (dan worden de kleuren aangepast)
+  - Slecht zicht (dan wordt de tekst groter)
 
+## Overige opties
 - Lees pagina
 - Contrast hoog
 - Smart contrast
