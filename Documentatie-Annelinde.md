@@ -46,6 +46,7 @@ Overige opties:
 
 ## Bronnen:
 
+- [Voltaren Gel website voor voorbeeld Tool](https://www.voltaren.nl/onze-producten/voltaren-gel/)
 - https://www.w3.org/WAI/tutorials/menus/
 - https://svelte.dev/docs/svelte/compiler-warnings
 - https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles
