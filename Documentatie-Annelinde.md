@@ -36,6 +36,11 @@ Overige opties:
 
 ### Belangrijk:
 
+Ik denk dat het menu een `<form>` of `<div>`-element kan zijn, met drie soorten invoervelden voor de toegankelijkheidsopties:
+- select-elementen,
+- range inputs,
+- checkboxen of radio-buttons.
+
 - Semantische HTML gebruiken
    - Gebruik geen `<div>`s waar het eigenlijk een `<button>`, `<nav>`, `<ul>`, `<section>`, etc. hoort te zijn.
 - Toetsenbordtoegankelijkheid
@@ -58,7 +63,3 @@ Overige opties:
 - https://svelte.dev/docs/svelte/compiler-warnings
 - https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles
 - https://www.deque.com/axe/devtools/
-
-
-
-
