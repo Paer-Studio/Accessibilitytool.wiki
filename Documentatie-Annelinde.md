@@ -26,7 +26,7 @@ Overige opties:
 
 ## Onderzoeksfase:
 
-- Uit gesprekken met developers kwamen de volgende mogelijke functionaliteiten naar voren:
+- Uit gesprekken met developers kwam naar voren:
   - Het controleren of de gebruiker al een andere toegankelijkheidstool in de browser gebruikt.
   - Het tonen van een pop-up om hulp aan te bieden binnen de applicatie zelf.
 
