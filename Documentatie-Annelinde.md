@@ -31,7 +31,7 @@ Overige opties:
   - Het tonen van een pop-up om hulp aan te bieden binnen de applicatie zelf.
 
 - Twee belangrijke technische randvoorwaarden zijn geïdentificeerd:
-  - Het moet grotendeels zonder JavaScript kunnen functioneren, dus we moeten een systeem bedenken waarin dat mogelijk is;
+  - Het moet grotendeels zonder JavaScript kunnen functioneren, dus we moeten een systeem bedenken waarin dat mogelijk is.
   - Een manier ontwikkelen waarop de tool zichzelf vanuit een private NPM-package kan downloaden en automatisch verbinding maakt met de HTML-elementen van elke webapplicatie.
 
 ## Belangrijk:
