@@ -34,7 +34,7 @@ Overige opties:
   - Het moet grotendeels zonder JavaScript kunnen functioneren, dus we moeten een systeem bedenken waarin dat mogelijk is.
   - Een manier ontwikkelen waarop de tool zichzelf vanuit een private NPM-package kan downloaden en automatisch verbinding maakt met de HTML-elementen van elke webapplicatie.
 
-## Belangrijk:
+### Belangrijk:
 
 - Semantische HTML gebruiken
    - Gebruik geen `<div>`s waar het eigenlijk een `<button>`, `<nav>`, `<ul>`, `<section>`, etc. hoort te zijn.
